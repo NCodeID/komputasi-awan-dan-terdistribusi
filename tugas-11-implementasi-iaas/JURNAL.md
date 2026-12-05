@@ -1,7 +1,11 @@
 # Jurnal Proses — Tugas 11
 
 ## Pemilihan skenario otomasi
-- Skenario dipilih & alasan: ...
+- **Skenario:** scheduled backup menggunakan `cron` + `rsync`.
+- **Alasan:**
+  - Pada studi kasus FoodGo, data seperti menu dan pesanan merupakan aset yang paling merugikan apabila hilang. Oleh karena itu, dari tiga skenario yang tersedia, backup adalah yang manfaatnya paling jelas bagi perusahaan.
+  - `cron` dan `rsync` dapat langsung di-install pada base image `ubuntu:22.04`. Hal ini juga sejalan dengan konsep IaaS, di mana pemilihan dan instalasi tool di level OS menjadi tanggung jawab pengguna.
+  - Hasilnya mudah dibuktikan, karena setiap menit muncul folder backup baru dengan isi yang terus bertambah.
 
 ## Kendala saat build/run
 - ...
