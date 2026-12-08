@@ -8,7 +8,16 @@
   - Hasilnya mudah dibuktikan, karena setiap menit muncul folder backup baru dengan isi yang terus bertambah.
 
 ## Kendala saat build/run
-- ...
+- Docker tidak dapat di build solusi yang dilakukan adalah melakukan docker builder prune
+<br/>
+bukti : <br/>
+
+<div align="center">
+
+![Gambar prune](bukti/prune.png) <br/>
+*gambar: bukti/prune.png* 
+
+</div>
 
 ## Bukti otomasi berjalan
 - Ringkasan hasil (detail lengkap di folder bukti/): 
@@ -22,6 +31,19 @@ Pengunduhan sistem dasar & fitur tambahan: Sistem operasi dasar Ubuntu 22.04 (30
 Penyiapan file perintah: Folder kerjaa /opt/provision sudah disiapkan, lalu file provision.sh berhasil disalin ke dalamnya dan diatur agar bisa langsung dijalankan.
 
 Hasil akhir: Seluruh rangkaian selesai semua dan hasilnya tersimpan
+
+- Bukti provision berjalan:
+<br/>Bukti:</br>
+
+<div align="center">
+
+![Gambar prune](bukti/bukti_copy_provision_docker.png) <br/>
+*gambar: bukti/bukti_copy_provision_docker.png* 
+
+</div>
+
+Bukti Log Lengkap ada disini: [Provision Log](bukti/provision_lengkap.log)
+
 
 ## Penjelasan tiap bagian `provision.sh`
 
@@ -44,4 +66,4 @@ Hasil akhir: Seluruh rangkaian selesai semua dan hasilnya tersimpan
 
 | Tanggal | Tool AI | Prompt yang diberikan | Ringkasan saran/ide AI | Bagaimana diolah jadi tulisan/kode sendiri |
 |---|---|---|---|---|
-| ... | ... | ... | ... | ... |
+| Tidak memakai AI | Tidak memakai AI | Tidak memakai AI | Tidak memakai AI | Tidak memakai AI |

@@ -1,0 +1,194 @@
+2026-12-08 03:54:05 - [provision] Provisioning dimulai, VM baru dijalankan (hostname: cb5a397cc512)
+2026-12-08 03:54:05 - [provision] Data contoh dibuat di /data/penting
+2026-12-08 03:54:05 - [provision] Script backup dibuat: /usr/local/bin/backup-data.sh
+2026-12-08 03:54:05 - [provision] Script simulasi aplikasi dibuat: /usr/local/bin/simulasi-aplikasi.sh
+2026-12-08 03:54:05 - [provision] Cron job terdaftar di /etc/cron.d/otomasi-perusahaan (jadwal backup: '* * * * *', menyimpan 5 backup terbaru)
+2026-12-08 03:54:05 - [provision] Daemon cron berjalan (PID 36)
+2026-12-08 03:54:05 - [backup] Backup berhasil -> /data/backup/backup-20261208-035405 (1 file, 12K)
+2026-12-08 03:54:05 - [provision] Backup pertama selesai
+2026-12-08 03:54:05 - [provision] Provisioning selesai, otomasi sudah aktif. Log ditampilkan di bawah (Ctrl+C untuk berhenti)
+2026-12-08 03:55:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-035501.txt
+2026-12-08 03:55:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-035501 (2 file, 16K)
+2026-12-08 03:56:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-035601.txt
+2026-12-08 03:56:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-035601 (3 file, 20K)
+2026-12-08 03:57:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-035701.txt
+2026-12-08 03:57:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-035701 (3 file, 20K)
+2026-12-08 03:58:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-035801.txt
+2026-12-08 03:58:02 - [backup] Backup berhasil -> /data/backup/backup-20261208-035801 (5 file, 28K)
+2026-12-08 03:59:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-035901.txt
+2026-12-08 03:59:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-035901 (6 file, 32K)
+2026-12-08 03:59:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-035901
+2026-12-08 04:00:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-040001.txt
+2026-12-08 04:00:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-040001 (7 file, 36K)
+2026-12-08 04:00:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-040001
+2026-12-08 04:01:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-040101.txt
+2026-12-08 04:01:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-040101 (8 file, 40K)
+2026-12-08 04:01:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-040101
+2026-12-08 04:02:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-040201.txt
+2026-12-08 04:02:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-040201 (9 file, 44K)
+2026-12-08 04:02:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-040201
+2026-12-08 04:03:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-040301.txt
+2026-12-08 04:03:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-040301 (10 file, 48K)
+2026-12-08 04:03:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-040301
+2026-12-08 04:04:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-040401.txt
+2026-12-08 04:04:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-040401 (11 file, 52K)
+2026-12-08 04:04:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-040401
+2026-12-08 04:05:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-040501.txt
+2026-12-08 04:05:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-040501 (12 file, 56K)
+2026-12-08 04:05:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-040501
+2026-12-08 04:06:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-040601.txt
+2026-12-08 04:06:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-040601 (13 file, 60K)
+2026-12-08 04:06:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-040601
+2026-12-08 04:07:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-040701.txt
+2026-12-08 04:07:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-040701 (14 file, 64K)
+2026-12-08 04:07:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-040701
+2026-12-08 04:08:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-040801.txt
+2026-12-08 04:08:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-040801 (15 file, 68K)
+2026-12-08 04:08:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-040801
+2026-12-08 04:09:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-040901.txt
+2026-12-08 04:09:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-040901 (16 file, 72K)
+2026-12-08 04:09:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-040901
+2026-12-08 04:10:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-041001.txt
+2026-12-08 04:10:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-041001 (17 file, 76K)
+2026-12-08 04:10:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-041001
+2026-12-08 04:11:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-041101.txt
+2026-12-08 04:11:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-041101 (18 file, 80K)
+2026-12-08 04:11:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-041101
+2026-12-08 04:12:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-041201.txt
+2026-12-08 04:12:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-041201 (19 file, 84K)
+2026-12-08 04:12:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-041201
+2026-12-08 04:13:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-041301.txt
+2026-12-08 04:13:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-041301 (20 file, 88K)
+2026-12-08 04:13:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-041301
+2026-12-08 04:14:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-041401.txt
+2026-12-08 04:14:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-041401 (21 file, 92K)
+2026-12-08 04:14:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-041401
+2026-12-08 04:15:02 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-041502.txt
+2026-12-08 04:15:02 - [backup] Backup berhasil -> /data/backup/backup-20261208-041502 (22 file, 96K)
+2026-12-08 04:15:02 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-041502
+2026-12-08 04:16:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-041601.txt
+2026-12-08 04:16:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-041601 (23 file, 100K)
+2026-12-08 04:16:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-041601
+2026-12-08 04:17:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-041701.txt
+2026-12-08 04:17:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-041701 (24 file, 104K)
+2026-12-08 04:17:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-041701
+2026-12-08 04:18:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-041801.txt
+2026-12-08 04:18:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-041801 (25 file, 108K)
+2026-12-08 04:18:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-041801
+2026-12-08 04:19:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-041901.txt
+2026-12-08 04:19:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-041901 (26 file, 112K)
+2026-12-08 04:19:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-041901
+2026-12-08 04:20:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-042001.txt
+2026-12-08 04:20:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-042001 (27 file, 116K)
+2026-12-08 04:20:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-042001
+2026-12-08 04:21:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-042101.txt
+2026-12-08 04:21:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-042101 (28 file, 120K)
+2026-12-08 04:21:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-042101
+2026-12-08 04:22:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-042201.txt
+2026-12-08 04:22:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-042201 (29 file, 124K)
+2026-12-08 04:22:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-042201
+2026-12-08 04:23:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-042301.txt
+2026-12-08 04:23:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-042301 (30 file, 128K)
+2026-12-08 04:23:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-042301
+2026-12-08 04:24:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-042401.txt
+2026-12-08 04:24:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-042401 (31 file, 132K)
+2026-12-08 04:24:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-042401
+2026-12-08 04:25:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-042501.txt
+2026-12-08 04:25:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-042501 (32 file, 136K)
+2026-12-08 04:25:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-042501
+2026-12-08 04:26:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-042601.txt
+2026-12-08 04:26:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-042601 (33 file, 140K)
+2026-12-08 04:26:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-042601
+2026-12-08 04:27:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-042701.txt
+2026-12-08 04:27:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-042701 (34 file, 144K)
+2026-12-08 04:27:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-042701
+2026-12-08 04:28:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-042801.txt
+2026-12-08 04:28:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-042801 (35 file, 148K)
+2026-12-08 04:28:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-042801
+2026-12-08 04:29:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-042901.txt
+2026-12-08 04:29:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-042901 (36 file, 152K)
+2026-12-08 04:29:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-042901
+2026-12-08 04:30:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-043001.txt
+2026-12-08 04:30:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-043001 (37 file, 156K)
+2026-12-08 04:30:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-043001
+2026-12-08 04:31:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-043101.txt
+2026-12-08 04:31:02 - [backup] Backup berhasil -> /data/backup/backup-20261208-043101 (38 file, 160K)
+2026-12-08 04:31:02 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-043101
+2026-12-08 04:32:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-043201.txt
+2026-12-08 04:32:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-043201 (39 file, 164K)
+2026-12-08 04:32:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-043201
+2026-12-08 04:33:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-043301.txt
+2026-12-08 04:33:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-043301 (40 file, 168K)
+2026-12-08 04:33:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-043301
+2026-12-08 04:34:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-043401.txt
+2026-12-08 04:34:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-043401 (41 file, 172K)
+2026-12-08 04:34:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-043401
+2026-12-08 04:35:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-043501.txt
+2026-12-08 04:35:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-043501 (42 file, 176K)
+2026-12-08 04:35:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-043501
+2026-12-08 04:36:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-043601.txt
+2026-12-08 04:36:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-043601 (43 file, 180K)
+2026-12-08 04:36:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-043601
+2026-12-08 04:37:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-043701.txt
+2026-12-08 04:37:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-043701 (44 file, 184K)
+2026-12-08 04:37:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-043701
+2026-12-08 04:38:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-043801.txt
+2026-12-08 04:38:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-043801 (45 file, 188K)
+2026-12-08 04:38:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-043801
+2026-12-08 04:39:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-043901.txt
+2026-12-08 04:39:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-043901 (46 file, 192K)
+2026-12-08 04:39:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-043901
+2026-12-08 04:40:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-044001.txt
+2026-12-08 04:40:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-044001 (47 file, 196K)
+2026-12-08 04:40:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-044001
+2026-12-08 04:41:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-044101.txt
+2026-12-08 04:41:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-044101 (48 file, 200K)
+2026-12-08 04:41:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-044101
+2026-12-08 04:42:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-044201.txt
+2026-12-08 04:42:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-044201 (49 file, 204K)
+2026-12-08 04:42:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-044201
+2026-12-08 04:43:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-044301.txt
+2026-12-08 04:43:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-044301 (50 file, 208K)
+2026-12-08 04:43:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-044301
+2026-12-08 04:44:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-044401.txt
+2026-12-08 04:44:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-044401 (51 file, 212K)
+2026-12-08 04:44:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-044401
+2026-12-08 04:45:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-044501.txt
+2026-12-08 04:45:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-044501 (52 file, 216K)
+2026-12-08 04:45:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-044501
+2026-12-08 04:46:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-044601.txt
+2026-12-08 04:46:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-044601 (53 file, 220K)
+2026-12-08 04:46:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-044601
+2026-12-08 04:47:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-044701.txt
+2026-12-08 04:47:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-044701 (54 file, 224K)
+2026-12-08 04:47:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-044701
+2026-12-08 04:48:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-044801.txt
+2026-12-08 04:48:02 - [backup] Backup berhasil -> /data/backup/backup-20261208-044801 (55 file, 228K)
+2026-12-08 04:48:02 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-044801
+2026-12-08 04:49:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-044901.txt
+2026-12-08 04:49:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-044901 (56 file, 232K)
+2026-12-08 04:49:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-044901
+2026-12-08 04:50:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-045001.txt
+2026-12-08 04:50:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-045001 (57 file, 236K)
+2026-12-08 04:50:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-045001
+2026-12-08 04:51:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-045101.txt
+2026-12-08 04:51:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-045101 (58 file, 240K)
+2026-12-08 04:51:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-045101
+2026-12-08 04:52:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-045201.txt
+2026-12-08 04:52:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-045201 (59 file, 244K)
+2026-12-08 04:52:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-045201
+2026-12-08 04:53:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-045301.txt
+2026-12-08 04:53:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-045301 (60 file, 248K)
+2026-12-08 04:53:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-045301
+2026-12-08 04:54:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-045401.txt
+2026-12-08 04:54:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-045401 (61 file, 252K)
+2026-12-08 04:54:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-045401
+2026-12-08 04:55:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-045501.txt
+2026-12-08 04:55:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-045501 (62 file, 256K)
+2026-12-08 04:55:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-045501
+2026-12-08 04:56:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-045601.txt
+2026-12-08 04:56:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-045601 (63 file, 260K)
+2026-12-08 04:56:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-045601
+2026-12-08 04:57:01 - [aplikasi] Pesanan baru disimpan: /data/penting/pesanan/pesanan-20261208-045701.txt
+2026-12-08 04:57:01 - [backup] Backup berhasil -> /data/backup/backup-20261208-045701 (64 file, 264K)
+2026-12-08 04:57:01 - [backup] Retention: backup lama dihapus -> /data/backup/backup-20261208-045701
