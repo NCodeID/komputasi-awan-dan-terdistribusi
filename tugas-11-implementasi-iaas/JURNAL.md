@@ -11,7 +11,17 @@
 - ...
 
 ## Bukti otomasi berjalan
-- Ringkasan hasil (detail lengkap di folder bukti/): ...
+- Ringkasan hasil (detail lengkap di folder bukti/): 
+
+Pembersihan data lama: Seluruh file sisa dari percobaan sebelumnya berhasil dibersihkan dan mengosongkan ruang penyimpanan sebesar 295,4 MB.
+
+Pembuatan ulang secara bersih: Sistem dibuat ulang dari nol tanpa mengambil sisa data lama agar hasilnya benar benar baru dan segar.
+
+Pengunduhan sistem dasar & fitur tambahan: Sistem operasi dasar Ubuntu 22.04 (30,07 MB) berhasil diunduh, kemudian dilanjutkan dengan pemasangan beberapa program pendukung (cron, rsync, curl, dan procps). Tahap ini memakan waktu paling lama, yaitu sekitar 20,8 detik.
+
+Penyiapan file perintah: Folder kerjaa /opt/provision sudah disiapkan, lalu file provision.sh berhasil disalin ke dalamnya dan diatur agar bisa langsung dijalankan.
+
+Hasil akhir: Seluruh rangkaian selesai semua dan hasilnya tersimpan
 
 ## Log Penggunaan AI (Level 2)
 

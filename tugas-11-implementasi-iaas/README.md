@@ -35,8 +35,24 @@ docker run --rm -it foodgo-custom-vm
 ## Analisis yang Wajib Ditulis di `README.md`
 
 1. Jelaskan mengapa skenario ini termasuk **IaaS** (bukan PaaS/SaaS) — kaitkan dengan siapa yang bertanggung jawab mengelola apa (OS, runtime, aplikasi) di model IaaS.
+
+Skenario ini masuk kategori IaaS (Infrastructure as a Service) karena pengguna diberi kendali penuh untuk menyiapkan server mulai dari sistem operasi hingga aplikasi di dalamnya, bukan sekadar menumpang kode atau memakai aplikasi yang sudah jadi.Pembagian tanggung jawab dalam model ini:
+
+Pihak penyedia layanan (atau komputer host): Hanya menyediakan "mesin" dasar, yaitu perangkat keras fisik (CPU, RAM, penyimpanan), jaringan, dan mesin virtualisasinya.
+
+Pengguna (kamu): Bertanggung jawab penuh atas segala hal di dalam mesin tersebut. Mulai dari memilih dan memperbarui sistem operasi (Ubuntu 22.04), memasang program pendukung (runtime/alat bantu seperti cron, rsync, dan curl), mengatur izin akses, hingga memasukkan dan menjalankan skrip aplikasi (provision.sh) sendiri.  
+
+ Bedanya dengan PaaS dan SaaS: Pada PaaS (seperti Heroku atau Vercel), kamu cukup mengunggah kode aplikasi tanpa perlu repot mengurus sistem operasi atau memasang paket Linux manual. Sementara pada SaaS (seperti Google Docs atau Gmail), kamu tinggal memakai aplikasi jadi tanpa menyentuh server maupun kode sama sekali.
+
+
+
 2. Jelaskan **perbedaan Docker container vs VM sungguhan** (isolasi kernel, overhead, use case mana yang lebih cocok untuk container vs VM) — dan kapan simulasi Docker ini **tidak cukup** merepresentasikan IaaS asli (mis. jika perusahaan butuh kernel Linux custom atau OS berbeda dari host).
+
+Perbedaan utamanya terletak pada pemisahan inti sistem dan beban kerjanya. VM sungguhan menjalankan sistem operasi beserta inti sistem (kernel) sendiri yang terpisah total dari komputer induk sehingga memakan RAM lebih besar dan lebih lama menyala, sedangkan Docker container berbagi kernel dengan komputer induknya sehingga jauh lebih ringan dan cepat. Karena itu, Docker lebih cocok untuk aplikasi modern yang ringan dan butuh cepat dipindahkan, sementara VM lebih cocok untuk kebutuhan keamanan ketat atau menyewakan server terpisah bagi banyak pengguna. Simulasi Docker ini tidak lagi cukup mewakili IaaS asli apabila perusahaan butuh memodifikasi inti Linux (custom kernel), membutuhkan isolasi keamanan tingkat tinggi, atau ingin menjalankan sistem operasi yang berbeda total dari komputer induknya (misalnya menjalankan Windows Server penuh di atas mesin Linux).
+
 3. Estimasi kasar: jika ini benar-benar di-deploy ke VM cloud (mis. AWS EC2 t2.micro Free Tier), instance seperti apa yang dibutuhkan dan berapa biayanya jika keluar dari batas free tier?
+
+Untuk menjalankan beban kerja ringan seperti Ubuntu 22.04 dengan skrip otomatisasi, cron, dan rsync, spesifikasi dasar seperti AWS EC2 t2.micro (1 vCPU, 1 GB RAM) atau versi lebih baru t3.micro (2 vCPU, 1 GB RAM) dengan penyimpanan 20–30 GB sudah sangat mencukupi. Jika sudah keluar dari batas gratis (Free Tier) dan dibiarkan menyala penuh 24 jam selama sebulan, biaya sewa mesinnya berkisar antara $7,6 hingga $10,7 per bulan (tergantung tipe dan lokasi server), ditambah biaya penyimpanan sekitar $1,6 per bulan serta alamat IP publik sekitar $3,6 per bulan. Secara keseluruhan, total estimasi biayanya berada di kisaran $13 hingga $16 per bulan atau sekitar Rp200.000 – Rp260.000 per bulan.
 
 ## Struktur Submission
 
