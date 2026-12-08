@@ -1,0 +1,17 @@
+2026-12-08 03:54:05 - [provision] Provisioning dimulai, VM baru dijalankan (hostname: cb5a397cc512)
+2026-12-08 03:54:05 - [provision] Data contoh dibuat di /data/penting
+2026-12-08 03:54:05 - [provision] Script backup dibuat: /usr/local/bin/backup-data.sh
+2026-12-08 03:54:05 - [provision] Script simulasi aplikasi dibuat: /usr/local/bin/simulasi-aplikasi.sh
+2026-12-08 03:54:05 - [provision] Cron job terdaftar di /etc/cron.d/otomasi-perusahaan (jadwal backup: '* * * * *', menyimpan 5 backup terbaru)
+2026-12-08 03:54:05 - [provision] Daemon cron berjalan (PID 36)
+2026-12-08 03:54:05 - [provision] Backup pertama selesai
+2026-12-08 03:54:05 - [provision] Provisioning selesai, otomasi sudah aktif. Log ditampilkan di bawah (Ctrl+C untuk berhenti)
+2026-12-08 03:54:05 - [provision] Provisioning dimulai, VM baru dijalankan (hostname: cb5a397cc512)
+2026-12-08 03:54:05 - [provision] Data contoh dibuat di /data/penting
+2026-12-08 03:54:05 - [provision] Script backup dibuat: /usr/local/bin/backup-data.sh
+2026-12-08 03:54:05 - [provision] Script simulasi aplikasi dibuat: /usr/local/bin/simulasi-aplikasi.sh
+2026-12-08 03:54:05 - [provision] Cron job terdaftar di /etc/cron.d/otomasi-perusahaan (jadwal backup: '* * * * *', menyimpan 5 backup terbaru)
+2026-12-08 03:54:05 - [provision] Daemon cron berjalan (PID 36)
+2026-12-08 03:54:05 - [backup] Backup berhasil -> /data/backup/backup-20261208-035405 (1 file, 12K)
+2026-12-08 03:54:05 - [provision] Backup pertama selesai
+2026-12-08 03:54:05 - [provision] Provisioning selesai, otomasi sudah aktif. Log ditampilkan di bawah (Ctrl+C untuk berhenti)
