@@ -63,3 +63,114 @@ Kebijakan **Level 2 (AI Assisted Idea Generation & Structuring)** berlaku — li
 
 - Karena hasil akhirnya adalah link publik yang bisa dicek langsung, dosen/asisten akan mengakses aplikasi kalian **secara langsung saat penilaian** — pastikan tetap aktif (tidak di-sleep karena tidak dipakai lama, atau kalian tahu cara membangunkannya) sampai jadwal penilaian selesai.
 - `JURNAL.md` wajib mencatat langkah konfigurasi apa saja yang dilakukan di dashboard platform (bukan cuma "klik deploy") beserta screenshot tiap langkah penting di `bukti/`.
+
+---
+
+## Cara Menjalankan di Lokal (Windows)
+
+Sudah dites dengan Python 3.12.10.
+
+```powershell
+cd tugas-12-implementasi-paas\app
+py -3.12 -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+python app.py
+```
+
+Setelah itu buka <http://localhost:5000>. Server dihentikan dengan `Ctrl+C`.
+
+`gunicorn` ikut ter-install dari `requirements.txt`, tetapi tidak bisa dijalankan di Windows. Di lokal kita pakai server bawaan Flask (`python app.py`), sedangkan `gunicorn` dipakai di Render.
+
+## Daftar Endpoint
+
+| Method | Path | Response | Keterangan |
+|---|---|---|---|
+| `GET` | `/` | HTML | Menampilkan nama kelompok (Fnatic) dan waktu server dalam WIB (UTC+7). |
+| `GET` | `/health` | JSON | Status aplikasi dan timestamp ISO 8601, dipakai sebagai health check. |
+
+Contoh response `/health` saat tes lokal:
+
+```json
+{"status":"ok","timestamp":"2026-12-25T12:54:06.610803+07:00"}
+```
+
+## Konfigurasi Deploy (Render)
+
+| Pengaturan | Nilai |
+|---|---|
+| Jenis service | Web Service |
+| Instance Type | Free |
+| Branch | `main` |
+| Language | Python 3 |
+| Root Directory | `tugas-12-implementasi-paas/app` |
+| Build Command | `pip install -r requirements.txt` |
+| Start Command | `gunicorn app:app` |
+| Health Check Path | `/health` |
+| Environment Variable | `PYTHON_VERSION` = `3.12.10` |
+
+Catatan:
+
+- `PYTHON_VERSION` harus diisi lengkap (`3.12.10`, bukan `3.12`). Kalau tidak diisi, Render memakai versi default-nya yang berbeda dengan versi yang kita tes ([docs](https://render.com/docs/python-version)).
+- `PORT` tidak perlu diisi manual. Render menyediakannya ([docs](https://render.com/docs/web-services)), dan `gunicorn` otomatis bind ke `0.0.0.0:$PORT`.
+- Karena Root Directory diisi, auto-deploy hanya terpicu kalau ada perubahan file di folder `app/` ([docs](https://render.com/docs/monorepo-support)).
+- Free Web Service akan *spin down* setelah 15 menit tanpa traffic. Request berikutnya butuh sekitar 1 menit untuk membangunkannya lagi ([docs](https://render.com/docs/free)). Jadi kalau link terasa lama saat pertama dibuka, tunggu sebentar.
+
+## Link Aplikasi Aktif
+
+- URL: _(diisi setelah deploy)_
+
+## Screenshot
+
+### Aplikasi diakses dari browser
+
+<div align="center">
+
+![Halaman utama](bukti/app-halaman-utama.png) <br/>
+*gambar: bukti/app-halaman-utama.png*
+
+</div>
+
+<div align="center">
+
+![Endpoint health](bukti/app-health.png) <br/>
+*gambar: bukti/app-health.png*
+
+</div>
+
+### Proses deploy di Render
+
+<div align="center">
+
+![Konfigurasi service](bukti/render-konfigurasi.png) <br/>
+*gambar: bukti/render-konfigurasi.png*
+
+</div>
+
+<div align="center">
+
+![Environment variable](bukti/render-env-python.png) <br/>
+*gambar: bukti/render-env-python.png*
+
+</div>
+
+<div align="center">
+
+![Health check path](bukti/render-health-check.png) <br/>
+*gambar: bukti/render-health-check.png*
+
+</div>
+
+<div align="center">
+
+![Log build dan deploy](bukti/render-log-deploy.png) <br/>
+*gambar: bukti/render-log-deploy.png*
+
+</div>
+
+<div align="center">
+
+![Dashboard status live](bukti/render-dashboard-live.png) <br/>
+*gambar: bukti/render-dashboard-live.png*
+
+</div>
