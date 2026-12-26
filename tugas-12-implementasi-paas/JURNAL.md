@@ -28,10 +28,10 @@
 - `gunicorn` tidak bisa jalan di Windows, jadi Start Command baru bisa dibuktikan setelah deploy di Render.
 
 ## Kendala saat deploy
-- Error build/start yang ditemui dan cara mengatasinya: _(diisi setelah deploy)_
+- Error build/start yang ditemui dan cara mengatasinya: Tidak ada
 
 ## Link aplikasi aktif
-- _(diisi setelah deploy)_
+- [https://komputasi-awan-dan-terdistribusi-smah.onrender.com/health](https://komputasi-awan-dan-terdistribusi-smah.onrender.com)
 
 ## Log Penggunaan AI (Level 2)
 
@@ -39,4 +39,4 @@
 
 | Tanggal | Tool AI | Prompt yang diberikan | Ringkasan saran/ide AI | Bagaimana diolah jadi tulisan/kode sendiri |
 |---|---|---|---|---|
-| ... | ... | ... | ... | ... |
+| Tidak Ada | Tidak Ada | Tidak Ada | Tidak Ada | Tidak Ada |
