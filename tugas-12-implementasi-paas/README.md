@@ -118,7 +118,7 @@ Catatan:
 
 ## Link Aplikasi Aktif
 
-- URL: _(diisi setelah deploy)_
+- URL: [https://komputasi-awan-dan-terdistribusi-smah.onrender.com/](https://komputasi-awan-dan-terdistribusi-smah.onrender.com)
 
 ## Hasil Analisis
 
@@ -154,3 +154,52 @@ Meski begitu, setiap pergeseran dari PaaS ke kontainer custom atau IaaS selalu m
 ### Aplikasi diakses dari browser
 
 <div align="center">
+
+![Halaman utama](bukti/bukti_tampilan_web.png) <br/>
+*gambar: bukti/bukti_tampilan_web.png*
+
+</div>
+
+<div align="center">
+
+![Endpoint health](bukti/bukti_endpoint_health.png) <br/>
+*gambar: bukti/bukti_endpoint_health.png*
+
+</div>
+
+### Proses deploy di Render
+
+<div align="center">
+
+![Konfigurasi service](bukti/bukti_deploy.png) <br/>
+*gambar: bukti/bukti_deploy.png*
+
+</div>
+
+<div align="center">
+
+![Environment variable](bukti/bukti_env.png) <br/>
+*gambar: bukti/bukti_env.png*
+
+</div>
+
+<div align="center">
+
+![Health check path](bukti/bukti_health.png) <br/>
+*gambar: bukti/x*
+
+</div>
+
+<div align="center">
+
+![Log build dan deploy](bukti/bukti_log.png) <br/>
+*gambar: bukti/bukti_log.png*
+
+</div>
+
+<div align="center">
+
+![Dashboard status live](bukti/bukti_dashboard_live.png) <br/>
+*gambar: bukti/bukti_dashboard_live.png*
+
+</div>
