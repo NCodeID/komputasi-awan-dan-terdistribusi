@@ -1,0 +1,14 @@
+# File kredensial
+.env
+.env.*
+!.env.example
+
+# Python cache & virtual environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# File log lokal
+*.log
+logs/
