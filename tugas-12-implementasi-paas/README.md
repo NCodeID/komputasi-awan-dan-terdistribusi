@@ -50,12 +50,12 @@ tugas-12-implementasi-paas/
 
 ## Rubrik Penilaian (Tugas 12)
 
-| Komponen | Bobot | Kriteria |
-|---|---|---|
-| Aplikasi berhasil di-deploy & aktif | 40% | Link diakses dosen/asisten dan benar-benar berfungsi saat penilaian |
-| Analisis tanggung jawab PaaS vs IaaS | 30% | Perbandingan konkret, bukan definisi umum |
-| Bukti proses deploy | 15% | Screenshot dashboard platform, log build |
-| Proses & kontribusi kelompok | 15% | `JURNAL.md`, commit history |
+| Komponen                             | Bobot | Kriteria                                                            |
+| ------------------------------------ | ----- | ------------------------------------------------------------------- |
+| Aplikasi berhasil di-deploy & aktif  | 40%   | Link diakses dosen/asisten dan benar-benar berfungsi saat penilaian |
+| Analisis tanggung jawab PaaS vs IaaS | 30%   | Perbandingan konkret, bukan definisi umum                           |
+| Bukti proses deploy                  | 15%   | Screenshot dashboard platform, log build                            |
+| Proses & kontribusi kelompok         | 15%   | `JURNAL.md`, commit history                                       |
 
 ## Batasan Penggunaan AI (Level 2)
 
@@ -78,16 +78,16 @@ pip install -r requirements.txt
 python app.py
 ```
 
-Setelah itu buka <http://localhost:5000>. Server dihentikan dengan `Ctrl+C`.
+Setelah itu buka [http://localhost:5000](http://localhost:5000). Server dihentikan dengan `Ctrl+C`.
 
 `gunicorn` ikut ter-install dari `requirements.txt`, tetapi tidak bisa dijalankan di Windows. Di lokal kita pakai server bawaan Flask (`python app.py`), sedangkan `gunicorn` dipakai di Render.
 
 ## Daftar Endpoint
 
-| Method | Path | Response | Keterangan |
-|---|---|---|---|
-| `GET` | `/` | HTML | Menampilkan nama kelompok (Fnatic) dan waktu server dalam WIB (UTC+7). |
-| `GET` | `/health` | JSON | Status aplikasi dan timestamp ISO 8601, dipakai sebagai health check. |
+| Method  | Path        | Response | Keterangan                                                             |
+| ------- | ----------- | -------- | ---------------------------------------------------------------------- |
+| `GET` | `/`       | HTML     | Menampilkan nama kelompok (Fnatic) dan waktu server dalam WIB (UTC+7). |
+| `GET` | `/health` | JSON     | Status aplikasi dan timestamp ISO 8601, dipakai sebagai health check.  |
 
 Contoh response `/health` saat tes lokal:
 
@@ -97,17 +97,17 @@ Contoh response `/health` saat tes lokal:
 
 ## Konfigurasi Deploy (Render)
 
-| Pengaturan | Nilai |
-|---|---|
-| Jenis service | Web Service |
-| Instance Type | Free |
-| Branch | `main` |
-| Language | Python 3 |
-| Root Directory | `tugas-12-implementasi-paas/app` |
-| Build Command | `pip install -r requirements.txt` |
-| Start Command | `gunicorn app:app` |
-| Health Check Path | `/health` |
-| Environment Variable | `PYTHON_VERSION` = `3.12.10` |
+| Pengaturan           | Nilai                               |
+| -------------------- | ----------------------------------- |
+| Jenis service        | Web Service                         |
+| Instance Type        | Free                                |
+| Branch               | `main`                            |
+| Language             | Python 3                            |
+| Root Directory       | `tugas-12-implementasi-paas/app`  |
+| Build Command        | `pip install -r requirements.txt` |
+| Start Command        | `gunicorn app:app`                |
+| Health Check Path    | `/health`                         |
+| Environment Variable | `PYTHON_VERSION` = `3.12.10`    |
 
 Catatan:
 
@@ -120,57 +120,37 @@ Catatan:
 
 - URL: _(diisi setelah deploy)_
 
+## Hasil Analisis
+
+
+
+### 1. Tabel Perbandingan Tanggung Jawab (Shared Responsibility)
+
+| Aspek                                         | Tanggung Jawab kami                 | Tanggung Jawab Platform (Render)               | Keterangan di Proyek Ini                                                                                                                                                                             |
+| --------------------------------------------- | ----------------------------------- | ---------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Hardware, server fisik, & jaringan datacenter | Tidak                               | Ya                                             | Seluruh infrastruktur fisik dikelola sepenuhnya oleh Render.                                                                                                                                         |
+| Virtualisasi & isolasi compute                | Tidak                               | Ya                                             | Render menyediakan dan mengisolasi instance Free Web Service secara otomatis.                                                                                                                        |
+| Sistem operasi & security patching            | Tidak                               | Ya                                             | Update OS, kernel Linux, dan penambalan celah keamanan server host ditangani Render.                                                                                                                 |
+| Runtime bahasa                                | Sebagian (menentukan versi)         | Ya (menyediakan & mengelola runtime)           | Kelompok menetapkan `PYTHON_VERSION=3.12.10` agar sesuai pengujian lokal; Render yang meng-install dan memelihara interpreter Python-nya.                                                          |
+| Web server / WSGI & reverse proxy             | Sebagian (menentukan Start Command) | Ya (menjalankan proses & reverse proxy)        | Kelompok menentukan `gunicorn app:app` dan mencantumkan `gunicorn==22.0.0` di `requirements.txt`; Render menjalankan prosesnya, me-restart jika crash, dan mengelola proxy publik di depannya. |
+| Port, routing publik, & TLS/HTTPS             | Sebagian (membaca env `PORT`)     | Ya (alokasi port, domain, & sertifikat TLS)    | Render menyuntikkan variabel `PORT` secara otomatis dan menyediakan akses `https://...onrender.com` tanpa perlu setup SSL manual.                                                                |
+| Health check & ketersediaan                   | Sebagian (menyediakan endpoint)     | Ya (polling & lifecycle instance)              | Kelompok membuat endpoint `/health` di `app.py`; Render yang mengeceknya secara berkala dan mengatur spin down (idle 15 menit) serta wake up (~1 menit).                                         |
+| Dependency aplikasi                           | Ya                                  | Tidak                                          | Daftar dan versi library di `app/requirements.txt` (`flask==3.0.3`, `gunicorn==22.0.0`) ditentukan kelompok; pembaruan jika ada celah keamanan (CVE) juga menjadi tanggung jawab kelompok.     |
+| Kode aplikasi & konfigurasi                   | Ya                                  | Tidak                                          | Logika endpoint `/` dan `/health`, format waktu WIB (UTC+7), penanganan bug, dan keamanan environment variable/secret sepenuhnya tanggung jawab kelompok.                                        |
+| Data & log aplikasi                           | Ya (arsitektur penyimpanan data)    | Sebagian (menampung log `stdout`/`stderr`) | Filesystem Free Web Service bersifat ephemeral (hilang saat spin down/redeploy), sehingga bila aplikasi butuh data persisten, kelompok wajib memakai database/storage terpisah.                      |
+
+
+
+### 2. Jika Aplikasi Butuh Library OS Khusus & Kapan IaaS/Kontainer Custom Lebih Tepat
+
+Environment PaaS native seperti runtime Python 3 di Render bersifat managed dan terbatas, sehingga pengguna umumnya tidak memiliki akses root penuh, tidak bebas menjalankan apt-get install, tidak dapat memuat modul kernel, dan tidak bisa memasang driver perangkat keras khusus. Akibatnya, jika aplikasi membutuhkan library sistem operasi atau driver khusus yang tidak tersedia di base image platform, proses build pip install -r requirements.txt dapat langsung gagal ketika mencoba mengompilasi paket yang membutuhkan header C atau shared library OS yang absen. Kalaupun build berhasil atau paket tersebut dipanggil secara langsung saat aplikasi berjalan, eksekusi tetap berisiko mengalami runtime error seperti command not found, cannot open shared object file, atau permission denied. Selain itu, Web Service PaaS memang dirancang untuk proses HTTP stateless dengan filesystem free tier yang bersifat ephemeral, sehingga kurang cocok untuk layanan latar sistem kustom maupun penyimpanan lokal permanen.
+
+Dalam kondisi seperti itu, pendekatan kontainer custom (Docker) atau IaaS justru lebih tepat dibandingkan PaaS native. Kontainer custom menjadi pilihan tengah yang ideal ketika aplikasi membutuhkan library OS tertentu, utilitas CLI khusus, atau versi binary spesifik—seperti ffmpeg atau library pengolahan PDF/gambar level OS—yang harus dipasang lewat package manager OS, namun tidak memerlukan akses ke kernel maupun driver fisik host; beberapa platform PaaS modern pun sudah mendukung mode deploy berbasis Dockerfile. Sementara itu, IaaS berupa VM penuh lebih tepat ketika aplikasi menuntut kendali menyeluruh atas OS, kernel, driver perangkat keras (misalnya GPU/CUDA atau perangkat USB/IoT), daemon sistem kustom melalui systemd, konfigurasi jaringan dan firewall tingkat rendah, atau syarat compliance yang tidak mengizinkan environment terkelola multi-tenant.
+
+Meski begitu, setiap pergeseran dari PaaS ke kontainer custom atau IaaS selalu membawa trade-off: fleksibilitas dan kendali teknis memang meningkat, tetapi beban operasional seperti OS patching, konfigurasi web server, pengelolaan firewall, sertifikat SSL, serta pemantauan daemon juga kembali menjadi tanggung jawab pengembang. Oleh karena itu, untuk aplikasi web standar seperti FoodGo saat ini yang cukup berjalan dengan Flask dan Gunicorn tanpa kebutuhan OS khusus, PaaS tetap menjadi pilihan yang paling efisien.
+
 ## Screenshot
 
 ### Aplikasi diakses dari browser
 
 <div align="center">
-
-![Halaman utama](bukti/app-halaman-utama.png) <br/>
-*gambar: bukti/app-halaman-utama.png*
-
-</div>
-
-<div align="center">
-
-![Endpoint health](bukti/app-health.png) <br/>
-*gambar: bukti/app-health.png*
-
-</div>
-
-### Proses deploy di Render
-
-<div align="center">
-
-![Konfigurasi service](bukti/render-konfigurasi.png) <br/>
-*gambar: bukti/render-konfigurasi.png*
-
-</div>
-
-<div align="center">
-
-![Environment variable](bukti/render-env-python.png) <br/>
-*gambar: bukti/render-env-python.png*
-
-</div>
-
-<div align="center">
-
-![Health check path](bukti/render-health-check.png) <br/>
-*gambar: bukti/render-health-check.png*
-
-</div>
-
-<div align="center">
-
-![Log build dan deploy](bukti/render-log-deploy.png) <br/>
-*gambar: bukti/render-log-deploy.png*
-
-</div>
-
-<div align="center">
-
-![Dashboard status live](bukti/render-dashboard-live.png) <br/>
-*gambar: bukti/render-dashboard-live.png*
-
-</div>
